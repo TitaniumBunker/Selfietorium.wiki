@@ -1,7 +1,9 @@
 Pre requisites : 
 
-RabbitMQ - install at command line : sudo apt-get install rabbitmq-server
-GPIO Zero : sudo apt-get install python3-gpiozero python-gpiozero
-Pygame : sudo apt-get install python-pygame
+* RabbitMQ - install at command line : sudo apt-get install rabbitmq-server
+* GPIO Zero : sudo apt-get install python3-gpiozero python-gpiozero
+* Pygame : sudo apt-get install python-pygame
+* 4tronix sample GPIO code for PiDie : http://4tronix.co.uk/blog/?p=194
+* inkscape : sudo apt-get install inkscape (required for Layouts)
 
-Mom's Typewriter font can be downloaded from here : http://users.cuci.nl/nonsuch/MType.zip
+* Mom's Typewriter font can be downloaded from here : http://users.cuci.nl/nonsuch/MType.zip
