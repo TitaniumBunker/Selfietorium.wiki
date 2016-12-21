@@ -29,8 +29,7 @@ In addition the SVG XML format also contains Descriptions for each photo, meanin
 It is a good idea to create your template based on layers. The sample template provided with the project works quite well as a base to see how to construct your own templates.
 
 ###Layers
-
-The template is based on a series of layers - these are optional, but it does make templates easier to work with.  Think of these layers as a stack, each layer build on the ones bellow it.
+The template is based on a series of layers - some of these are optional, but it does make templates easier to work with.  Think of these layers as a stack, each layer build on the ones bellow it.  All images present in the photos layer will be replaced with photos from the picam
 
 ####Background
 This provides the background image that the other images will be composited onto.
