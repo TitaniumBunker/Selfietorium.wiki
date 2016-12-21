@@ -1,2 +1,3 @@
 the main construction of the selfietorium is a box with a slot on the side to allow for prints. there are 2 areas that need to be examined: the front face and the back face
 The front face houses the camera, Raspberry Pi, Screen and associated driver and control boards. The screen doesn't have mounting holes. In order to mount the screen it will be secured with gaffer tape and sandwiched between a front an back oard which will allow for mounting of all the major components:
+![](https://github.com/TitaniumBunker/Selfietorium/blob/master/Reference/selfytorium%20frontpanel.png?raw=true)
