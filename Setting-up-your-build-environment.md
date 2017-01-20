@@ -11,5 +11,6 @@ Pre requisites :
 * Optional : CUPS-PDF (virtual PDF printer - good for testing)
 ** don't forget to add pi to the lpadmin group : 
 sudo adduser pi lpadmin
-* python-twitter - library for sending tweets from python : sudo apt-get install python-twitter
+* ~~python-twitter~~ - library for sending tweets from python : sudo apt-get install python-twitter
+* tweepy - library for sending tweets from python : sudo apt-get install python-tweepy
 * Mom's Typewriter font can be downloaded from here : http://users.cuci.nl/nonsuch/MType.zip
