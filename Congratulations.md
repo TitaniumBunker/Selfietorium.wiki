@@ -7,7 +7,8 @@ There are a number of moving parts that make up the selfietorium system, includi
 Running selfietorium will automatically create a boothsettings.json file the first time it is run, with typical settings.
 
 ## boothsettings.json ##
-```{
+```
+{
   "prePhotoPhrase": "Smile",
   "shutterSound": "Assets/62491__benboncan__dslr-click.wav",
   "layout": "Templates/Template1.svg",
@@ -42,10 +43,21 @@ Running selfietorium will automatically create a boothsettings.json file the fir
 }
 
 ```
+|Settings    |Description|
+|------------|------------------------------------------------------------|
+|PrinterName | Replace this with the printer name used to print the photos|
+|CameraModule| Name of the module used to access the camera.              |
+|CameraFile  | Name of the module file used to access the camera.         |
 
-|PrinterName| Replace this with the printer name used to print the photos|
-|
+## Camera module support##
+Selfietorium ships with the following camera modules : 
 
+|CameraModule               |CameraFile |Description                                                       |
+|---------------------------|-----------|------------------------------------------------------------------|
+|libselfietorium.USBCamera  |USBCamera  |Presents a standard webcam as a camera source (uses Video 4 Linux)|
+|libselfietorium.PicamCamera|PicamCamera|Exposes the raspberry Pi camera module as a camera source.        |
+|libselfietorium.FakeCamera|FakeCamera  |Returns an eagle picture back as a fake camera.|
+ 
 
 
 
